@@ -62,22 +62,22 @@
         </logicalFolder>
       </logicalFolder>
       <logicalFolder name="f1" displayName="Motor" projectFiles="true">
-        <itemPath>../common_files/motor/analog.h</itemPath>
-        <itemPath>../common_files/motor/conversion_macros.h</itemPath>
-        <itemPath>../common_files/motor/motor.h</itemPath>
-        <itemPath>../common_files/motor/tables.h</itemPath>
+        <itemPath>common_files/motor/analog.h</itemPath>
+        <itemPath>common_files/motor/conversion_macros.h</itemPath>
+        <itemPath>common_files/motor/motor.h</itemPath>
+        <itemPath>common_files/motor/tables.h</itemPath>
       </logicalFolder>
       <logicalFolder name="f2" displayName="Utils" projectFiles="true">
-        <itemPath>../common_files/utils/button_led.h</itemPath>
-        <itemPath>../common_files/utils/dbg_pins.h</itemPath>
-        <itemPath>../common_files/utils/dbg_logger.h</itemPath>
-        <itemPath>../common_files/utils/precise_delay.h</itemPath>
-        <itemPath>../common_files/utils/sw_timer.h</itemPath>
-        <itemPath>../common_files/utils/pwm_in.h</itemPath>
-        <itemPath>../common_files/utils/frac-lib.h</itemPath>
+        <itemPath>common_files/utils/button_led.h</itemPath>
+        <itemPath>common_files/utils/dbg_pins.h</itemPath>
+        <itemPath>common_files/utils/dbg_logger.h</itemPath>
+        <itemPath>common_files/utils/precise_delay.h</itemPath>
+        <itemPath>common_files/utils/sw_timer.h</itemPath>
+        <itemPath>common_files/utils/pwm_in.h</itemPath>
+        <itemPath>common_files/utils/frac-lib.h</itemPath>
       </logicalFolder>
       <itemPath>mcc_mapping.h</itemPath>
-      <itemPath>../common_files/config.h</itemPath>
+      <itemPath>common_files/config.h</itemPath>
     </logicalFolder>
     <logicalFolder name="ExternalFiles"
                    displayName="Important Files"
@@ -146,26 +146,26 @@
         </logicalFolder>
       </logicalFolder>
       <logicalFolder name="f1" displayName="Motor" projectFiles="true">
-        <itemPath>../common_files/motor/analog.c</itemPath>
-        <itemPath>../common_files/motor/motor.c</itemPath>
-        <itemPath>../common_files/motor/tables.c</itemPath>
+        <itemPath>common_files/motor/analog.c</itemPath>
+        <itemPath>common_files/motor/motor.c</itemPath>
+        <itemPath>common_files/motor/tables.c</itemPath>
       </logicalFolder>
       <logicalFolder name="f2" displayName="Utils" projectFiles="true">
-        <itemPath>../common_files/utils/button_led.c</itemPath>
-        <itemPath>../common_files/utils/dbg_logger.c</itemPath>
-        <itemPath>../common_files/utils/sw_timer.c</itemPath>
-        <itemPath>../common_files/utils/pwm_in.c</itemPath>
-        <itemPath>../common_files/utils/frac-lib.s</itemPath>
+        <itemPath>common_files/utils/button_led.c</itemPath>
+        <itemPath>common_files/utils/dbg_logger.c</itemPath>
+        <itemPath>common_files/utils/sw_timer.c</itemPath>
+        <itemPath>common_files/utils/pwm_in.c</itemPath>
+        <itemPath>common_files/utils/frac-lib.s</itemPath>
       </logicalFolder>
-      <itemPath>../common_files/app.c</itemPath>
+      <itemPath>common_files/app.c</itemPath>
       <itemPath>main.c</itemPath>
       <itemPath>util_da.s</itemPath>
     </logicalFolder>
   </logicalFolder>
   <sourceRootList>
-    <Elem>../common_files</Elem>
-    <Elem>../common_files/motor</Elem>
-    <Elem>../common_files/utils</Elem>
+    <Elem>common_files</Elem>
+    <Elem>common_files/motor</Elem>
+    <Elem>common_files/utils</Elem>
     <Elem>.</Elem>
   </sourceRootList>
   <projectmakefile>Makefile</projectmakefile>
@@ -211,7 +211,7 @@
         <makeCustomizationEnableLongLines>false</makeCustomizationEnableLongLines>
         <makeCustomizationNormalizeHexFile>false</makeCustomizationNormalizeHexFile>
       </makeCustomizationType>
-      <item path="../common_files/utils/dbg_logger.c" ex="true" overriding="false">
+      <item path="common_files/utils/dbg_logger.c" ex="true" overriding="false">
         <HI-TECH-COMP>
         </HI-TECH-COMP>
         <HI-TECH-LINK>
@@ -230,7 +230,7 @@
         <property key="define-macros" value=""/>
         <property key="disable-optimizations" value="false"/>
         <property key="extra-include-directories"
-                  value="../common_files;../common_files/motor;../common_files/utils;."/>
+                  value="common_files;common_files/motor;common_files/utils;."/>
         <property key="favor-optimization-for" value="-speed,+space"/>
         <property key="garbage-collect-data" value="true"/>
         <property key="garbage-collect-functions" value="true"/>
@@ -478,7 +478,7 @@
         <makeCustomizationEnableLongLines>false</makeCustomizationEnableLongLines>
         <makeCustomizationNormalizeHexFile>false</makeCustomizationNormalizeHexFile>
       </makeCustomizationType>
-      <item path="../common_files/utils/dbg_logger.c" ex="false" overriding="false">
+      <item path="common_files/utils/dbg_logger.c" ex="false" overriding="false">
         <HI-TECH-COMP>
         </HI-TECH-COMP>
         <HI-TECH-LINK>
@@ -497,7 +497,7 @@
         <property key="define-macros" value=""/>
         <property key="disable-optimizations" value="false"/>
         <property key="extra-include-directories"
-                  value="../common_files;../common_files/motor;../common_files/utils;."/>
+                  value="common_files;common_files/motor;common_files/utils;."/>
         <property key="favor-optimization-for" value="-speed,+space"/>
         <property key="garbage-collect-data" value="true"/>
         <property key="garbage-collect-functions" value="true"/>

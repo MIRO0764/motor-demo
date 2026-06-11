@@ -9,9 +9,9 @@
             <sourceEncoding>ISO-8859-1</sourceEncoding>
             <make-dep-projects/>
             <sourceRootList>
-                <sourceRootElem>../common_files</sourceRootElem>
-                <sourceRootElem>../common_files/motor</sourceRootElem>
-                <sourceRootElem>../common_files/utils</sourceRootElem>
+                <sourceRootElem>common_files</sourceRootElem>
+                <sourceRootElem>common_files/motor</sourceRootElem>
+                <sourceRootElem>common_files/utils</sourceRootElem>
                 <sourceRootElem>.</sourceRootElem>
             </sourceRootList>
             <confList>
