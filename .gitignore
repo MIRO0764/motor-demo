@@ -1,0 +1,18 @@
+# MPLAB X build outputs
+/build/
+/dist/
+/debug/
+
+# Generated intermediate files
+/.generated_files/
+
+# Local MPLAB X user settings
+/nbproject/private/
+
+# Editor and operating-system files
+*.log
+*.tmp
+*.bak
+*~
+.DS_Store
+Thumbs.db
